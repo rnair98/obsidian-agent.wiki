@@ -1,4 +1,4 @@
-# ARCHITECTURE.md — obsidian-agent
+# ARCHITECTURE — obsidian-agent
 
 > **Purpose.** This document is the authoritative mental model for the
 > `obsidian-agent` codebase. Every AI agent and human contributor MUST read it
