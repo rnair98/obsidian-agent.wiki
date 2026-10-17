@@ -1,0 +1,37 @@
+ARCHITECTURE.md
+  s_9171ba00127552::t_cc6900969e7415 1,3,5
+Architecture-legacy.md
+  s_9171ba00127552::t_11d69f3e7bcb5f 1-538
+Code-intelligence-plan.md
+  s_9171ba00127552::t_b08c918a924784 1-737
+Development-history.md
+  s_9171ba00127552::t_8bcdad1f2397a5 1-70
+Feynman-audit.md
+  s_9171ba00127552::t_69c4e9c275901a 1-369
+Historical-code-intelligence-steps.md
+  s_9171ba00127552::t_ec1b8c010cc80c 1-770
+Home.md
+  s_9171ba00127552::t_0bf3bc8788b31e 1,3-21
+Implementation-tasks.md
+  s_9171ba00127552::t_3270d57cc5591f 1-121
+OpenResearch-audit.md
+  s_9171ba00127552::t_2698d4bdb00c03 1-273
+Roadmap.md
+  s_9171ba00127552::t_94c89543f62282 1-602
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b61557d3ceb875c9ea95e5aff724513cf3daee39",
+  "prompts": {},
+  "sessions": {
+    "s_9171ba00127552": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01a0e10e-2193-7c83-b0aa-f3b6adf62fa8",
+        "model": "unknown"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
