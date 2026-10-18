@@ -1,0 +1,19 @@
+Roadmap.md
+  s_600da0793cc28b::t_10b6bea9011413 203-218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "16809b48b29def3477a7bf3ed2630e3e2910bd43",
+  "prompts": {},
+  "sessions": {
+    "s_600da0793cc28b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4af32820-67ac-4391-b2e4-2f13cc5383ec",
+        "model": "unknown"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
