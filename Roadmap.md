@@ -200,7 +200,22 @@ cannot yet meet become its backlog; swe-term must not gain research nouns
    `langgraph-checkpoint-postgres`, `psycopg`, `openinference-instrumentation-langchain`,
    the Compose `db` service, `graphs/`, `compose_graphs`, and the §9 adoption-gate
    table. `test_framework_boundary.py` becomes a zero-import check. ARCHITECTURE.md
-   §§1, 2, 4, 8, 9 and 12 are rewritten in the cutover change.
+   §§1, 2, 4, 8, 9 and 12 are rewritten in the cutover change. Also deleted
+   (added 2026-10-18 from a dependency audit):
+   - `app/engine/nodes/builders/middleware.py`. `ToolRetryMiddleware` becomes
+     swe-term bounded retry. `ContextEditingMiddleware` (`[cleared]` at 50k
+     tokens, keep 3) becomes swe-term compaction, which must retain evidence (T10, C5).
+   - `ProviderStrategy`, the layered `parse_structured` recovery in
+     `app/engine/parsing.py` and `json-repair`, once C2 typed output (OA-002)
+     replaces them. Before deleting, decide whether repair survives as a declared
+     provider fallback; swe-term treats a schema violation as a failure.
+   - `app/harness` session lifecycle, mounts and policy evaluation, which swe-term
+     workspace policy takes over. The shell grammar and our path rechecks stay as
+     host-hosted tool code (items 4 and 7).
+   - Phoenix registration for model spans in `app/main.py`; swe-term emits
+     `gen_ai.*` spans. Domain spans stay.
+   - `openai`, `mcp`, `scipy` and `wrapt` if they are still unimported in `app/`.
+     First confirm that none is a required transitive pin.
 
 ### Convergence gates (order, not dates)
 
