@@ -101,6 +101,29 @@ refetch 0 ['fetched octocat/Hello-World to /repos/octocat/Hello-World.git']
 
 Interpretation: lazy fetch still works with the narrowed exec rule.
 
+### Second review and E7d
+
+A second adversarial review confirmed the fixes above and found four more problems, each reproduced:
+
+- git inherited the server's stdin. `cat-file --batch-check` echoed piped host input, and in a terminal it could read keystrokes. Now `stdin` is `/dev/null` on every git call.
+- A mirror could get stuck permanently. After an upstream default-branch rename, or a clone killed by the timeout, `HEAD` pointed nowhere, and agents cannot delete mirrors. Now the first clone goes to a `.partial` directory that is renamed into place only on success, and each refresh re-points `HEAD` from `ls-remote --symref`.
+- `--op` (a 2-character abbreviation of `--open-files-in-pager`) passed the argv check. The minimum abbreviation length is now 2.
+- `(subpath "/usr")` exposed `/usr/local` and `/usr/share`. Reads are now limited to `/usr/lib`.
+
+Each fix has a test that fails when the fix is reverted; all five reverts were run. ARCHITECTURE.md §10 now names the two permissions that stay wide (`mach-lookup`, TCP 443 to any host), the lack of a Monty call budget, and disk use from lazy fetches.
+
+E7d reran the end-to-end script on the fixed code (`e7d_product.py`, same command as E7c):
+
+```
+clone 0 ['cloned octocat/Hello-World to /repos/octocat/Hello-World.git']
+missing_blobs_before 2
+blame 0 76294131 (Johnneylee Jack Rollins 2011-09-13 21:42:41 -0700 1) Hello World!
+monty 0 0 7fd1a60
+refetch 0 ['fetched octocat/Hello-World to /repos/octocat/Hello-World.git']
+```
+
+Interpretation: agrees.
+
 ### Not run
 
 - E5, Code Mode vs bash on graded archaeology questions (correctness, turns, tokens, wall time). This needs a model eval fixture and provider credentials. Until it runs, the claim that Code Mode reduces tool calls is unmeasured; only the safety argument is evidenced.
