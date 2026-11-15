@@ -79,6 +79,28 @@ refetch 0 ['fetched octocat/Hello-World to /repos/octocat/Hello-World.git']
 
 - Interpretation: agrees.
 
+### Review (ARCHITECTURE.md §11.3) and E7c
+
+The adversarial reviewer found that E6's exec limit was too wide. `log --output=objects/x.py` followed by `grep --no-index -O<toolchain>/python3` ran agent-written Python inside the sandbox, which read the token from `GIT_CONFIG_*`. The reviewer also found that a repeat `clone --bare` never moved branches (a bare clone has no fetch refspec), and that the tarball download had lost its timeout. Fixes:
+
+- Exec is limited to the `git` binary and `git-remote-http`. `test_sandbox_denies_exec_of_other_programs` runs the reviewer's exec step below the argv check, and it fails with the old toolchain-wide rule.
+- `--output`, `-O`/`--open-files-in-pager` and `--no-index`, including abbreviations, are rejected as a second layer.
+- The refresh fetches `refs/heads/*` and `refs/tags/*` explicitly. `test_repeat_mirror_clone_moves_branches_forward` fails without that.
+- The refresh refuses a mirror with `objects/info/alternates`.
+- githubkit requests time out at 90 s.
+
+E7c reran `e7c_product.py` on the fixed code (same command as E7b):
+
+```
+clone 0 ['cloned octocat/Hello-World to /repos/octocat/Hello-World.git']
+missing_blobs_before 2
+blame 0 76294131 (Johnneylee Jack Rollins 2011-09-13 21:42:41 -0700 1) Hello World!
+monty 0 0 7fd1a60
+refetch 0 ['fetched octocat/Hello-World to /repos/octocat/Hello-World.git']
+```
+
+Interpretation: lazy fetch still works with the narrowed exec rule.
+
 ### Not run
 
 - E5, Code Mode vs bash on graded archaeology questions (correctness, turns, tokens, wall time). This needs a model eval fixture and provider credentials. Until it runs, the claim that Code Mode reduces tool calls is unmeasured; only the safety argument is evidenced.
@@ -88,5 +110,6 @@ refetch 0 ['fetched octocat/Hello-World to /repos/octocat/Hello-World.git']
 ## Follow-ups
 
 - Replace the Seatbelt wrapper with swe-term's fail-closed sandbox argv wrapper when it ships (cross-project request OA-005).
+- An agent can still write into the mirror's object store (short-option clusters pass the argv layer). The worst case is a corrupted mirror; deleting it and running `git clone --bare` again recovers.
 - Concurrent `git clone --bare` of the same repository has no per-mirror lock. A losing clone fails visibly, and a retry fetches.
 - Consider exposing other harness commands to Monty the same way, if E5 shows that Code Mode earns it.
