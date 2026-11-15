@@ -1,0 +1,21 @@
+Git-archaeology-plan.md
+  s_d31fc1338fa299::t_e83562e556951f 104-126
+experiments/git-archaeology/e7d_product.py
+  s_d31fc1338fa299::t_45c9524727e335 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "852e7354da7568ddf90cb0c086edf63adb826077",
+  "prompts": {},
+  "sessions": {
+    "s_d31fc1338fa299": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7626c582-b65a-4b01-94c3-ee292578d54f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
