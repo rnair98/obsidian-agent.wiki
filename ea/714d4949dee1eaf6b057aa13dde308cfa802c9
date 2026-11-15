@@ -1,0 +1,31 @@
+experiments/embedding-retrieval/e1_backlinks.py
+  s_055bf0a65c238a::t_9181cfb781d0c5 1-39
+experiments/embedding-retrieval/e4_embedding_recall.py
+  s_055bf0a65c238a::t_9181cfb781d0c5 1-65
+experiments/embedding-retrieval/e5_threshold_independent_fixture.py
+  s_055bf0a65c238a::t_9181cfb781d0c5 1-118
+experiments/embedding-retrieval/e3_lexical_recall.py
+  s_055bf0a65c238a::t_9181cfb781d0c5 1-67
+experiments/embedding-retrieval/e5_threshold.py
+  s_055bf0a65c238a::t_9181cfb781d0c5 1-109
+Embedding-retrieval-records.md
+  s_055bf0a65c238a::t_0dc0312526e92f 1-65
+experiments/embedding-retrieval/e4b_no_prefix.py
+  s_055bf0a65c238a::t_07ba144620d191 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ea714d4949dee1eaf6b057aa13dde308cfa802c9",
+  "prompts": {},
+  "sessions": {
+    "s_055bf0a65c238a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c979245e-6f2a-4e62-88c7-b1c351a1f58a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
