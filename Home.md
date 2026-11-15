@@ -6,6 +6,7 @@ Current usage, setup, architecture, tests and operating contracts live in the [r
 
 - [Roadmap](https://github.com/rnair98/obsidian-agent/wiki/Roadmap)
 - [Implementation tasks](https://github.com/rnair98/obsidian-agent/wiki/Implementation-tasks)
+- [Git archaeology through Code Mode](https://github.com/rnair98/obsidian-agent/wiki/Git-archaeology-plan)
 - [Code intelligence plan (historical design)](https://github.com/rnair98/obsidian-agent/wiki/Code-intelligence-plan)
 - [Code intelligence steps (historical)](https://github.com/rnair98/obsidian-agent/wiki/Historical-code-intelligence-steps)
 
