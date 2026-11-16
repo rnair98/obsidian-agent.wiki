@@ -84,4 +84,76 @@ exit=1
 - Raw rewrites: `e7_abstractions.json` (a replay with this file skips the API).
 - Observation, independent corpus: `precision@8 = 1/8 gate=6`, exit 1; planted ranks 3, 9, 38, 54, 63, 71, 143, 296 of 978. Top pairs: cooking ~ pottery 0.815, pottery ~ immunology 0.806.
 - Observation, original corpus: `precision@7 = 1/7 gate=5`, exit 1; planted ranks 2, 30, 33, 36, 72, 75, 274 of 547.
-- Interpretation: falsified on both. Abstract rewrites converge on generic causal vocabulary, so unrelated notes also look alike. Embedding similarity, raw or abstracted, does not rank cross-domain analogies; an LLM must judge candidate pairs directly.
+- Interpretation: falsified on both fixtures. Abstract rewrites converge on generic causal vocabulary, so unrelated notes also look alike. These model, prompt and ranking configurations failed the analogy gate. That does not rule out other embedding approaches or establish that direct LLM judgments will work.
+
+## E8a: recall ceiling for a bounded candidate pool (`e8_candidates.py`)
+
+- Assumption and bias: a direct LLM judge can find analogies among each note's top eight neighbors. The familiar retrieve-and-rerank pattern makes that assumption tempting, but a judge cannot recover a pair excluded by retrieval.
+- Conflicting accounts: [Sentence Transformers' retrieve-and-rerank guide](https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) describes candidate retrieval before expensive pair scoring. The [SCAN paper abstract](https://arxiv.org/abs/2211.15268) distinguishes mappings across dissimilar domains from conventional analogies between similar domains. Neither establishes success here.
+- Hypothesis, stated before running: the union of top-eight cosine neighborhoods, with the 0.5 floor, different domain tags and pairs within two graph hops excluded, retains at least `ceil(5/7 * planted)` planted analogies on both saved corpora. Self occupies one neighbor slot, matching a self-inclusive query.
+- Falsifier: fewer than that gate on either corpus. No randomness; ties use the synthetic note ID.
+- Inputs: E6's original corpus and E6b's independent corpus, unchanged. Model: cached `bge-small-en-v1.5` GGUF F16, CLS pooling. Body-only queries and documents; these are a proxy, not runtime-form notes. [`e8_runtime.json`](experiments/embedding-retrieval/e8_runtime.json) pins the application revision, lock hash, Python/SQLite/package versions, loaded sqlite-vec binary hash and debug identity, GGUF revision/hash, and llama-server build. The local path dependency is identified by its loaded binary, not assumed to match a clean sibling checkout.
+
+From the project root, start the local sidecar in another terminal:
+
+```sh
+llama-server -hf unsloth/bge-small-en-v1.5-GGUF:F16 --embedding --pooling cls --host 127.0.0.1 --port 18933
+uv run --frozen python -I .wiki/experiments/embedding-retrieval/e8_candidates.py .wiki/experiments/embedding-retrieval/e6b_independent_corpus.py 18933
+uv run --frozen python -I .wiki/experiments/embedding-retrieval/e8_candidates.py .wiki/experiments/embedding-retrieval/e6_bridges.py 18933
+```
+
+The observed run used the same already-cached model through `-m`; it downloaded no weights. Stop the task-owned sidecar after replay.
+
+Observation summaries (exact emitted JSON, stderr and exit codes for every final replay command are in [`e8_replay_observations.json`](experiments/embedding-retrieval/e8_replay_observations.json)):
+
+```text
+independent: notes=45 candidate_pairs=186 available=6 planted=8 gate=6 missing=[[ch,va],[pc,tp]] linked_analogy_excluded=true exit=0
+original: notes=34 candidate_pairs=155 available=7 planted=7 gate=5 missing=[] linked_analogy_excluded=true exit=0
+independent corpus sha256=b324bb9fe2a8ecb9ce972fd0ac8c559eb41f54cc7a2cec0e45920d063cc9d021
+original corpus sha256=f37a96e79ebbadff64693a6e73a537409c9e45e0baf8ac62e61eeb0233434bc8
+```
+
+An independent agent replayed both commands and obtained the same counts, hashes and exit codes. Initial sandboxed attempts failed on loopback permissions; the successful replay had loopback access.
+
+Named disturbance: `e8_runtime_replication.py` exercises actual `SimilarityIndex` with temporary vault and assets directories, synthetic IDs as filename-derived titles, and matching `title. body` queries. This also changes cosine storage to the runtime float32 sqlite-vec path:
+
+```sh
+uv run --frozen python -I .wiki/experiments/embedding-retrieval/e8_runtime_replication.py .wiki/experiments/embedding-retrieval/e6b_independent_corpus.py 18933
+uv run --frozen python -I .wiki/experiments/embedding-retrieval/e8_runtime_replication.py .wiki/experiments/embedding-retrieval/e6_bridges.py 18933
+```
+
+```text
+independent: notes=45 candidate_pairs=191 available=8 planted=8 gate=6 missing=[] linked_analogy_excluded=true exit=0
+original: notes=34 candidate_pairs=142 available=7 planted=7 gate=5 missing=[] linked_analogy_excluded=true exit=0
+```
+
+Interpretation: the candidate gate survives these fixtures. The body-only independent result has no margin. Runtime-form candidates differ, so E8b's judge results below must not be presented as results on the runtime-form pool. Real titles, arbitrary queries, long notes, larger corpora and different embedding models remain untested. Domain and hop filters are proposed orchestration; `vault similar` itself does not apply them. Synthetic domain labels do not prove that two fields differ.
+
+## E8b: direct LLM ranking within that pool (`e8_judge.py`)
+
+- Hypothesis, stated before running: the configured OpenAI model ranks at least `ceil(5/7 * planted)` planted analogies in its first `planted` results, from E8a's bounded pool. Falsifiers: fewer hits on either corpus, malformed output, or an invalid pair.
+- Bounds: at most 64 synthetic notes, 256 candidate pairs and eight returned bridges per call; two model calls in this run. Seed 42 assigns opaque IDs and note order. No private vault content is sent. Pair labels are withheld.
+- The output carries a shared mechanism, a role mapping and a limitation for each pair. A schema and host checks reject unknown IDs, self-pairs, duplicate pairs, unlisted pairs and empty explanations. These checks validate the envelope, not the truth of the mapping.
+- Model: `gpt-6.1-sol`. Full prompts, synthetic inputs, usage and parsed outputs are saved in `e8_independent_judgment.json` and `e8_original_judgment.json`. With those files present, replay uses no API or embedding service:
+
+```sh
+uv run --frozen python -I .wiki/experiments/embedding-retrieval/e8_judge.py .wiki/experiments/embedding-retrieval/e6b_independent_corpus.py .wiki/experiments/embedding-retrieval/e8_independent_judgment.json 18933
+uv run --frozen python -I .wiki/experiments/embedding-retrieval/e8_judge.py .wiki/experiments/embedding-retrieval/e6_bridges.py .wiki/experiments/embedding-retrieval/e8_original_judgment.json 18933
+```
+
+To obtain a fresh model sample, use a new output path. That calls OpenAI and the local embedding service; do not delete the saved observations.
+
+Observation summaries (exact replay output is in `e8_replay_observations.json`):
+
+```text
+independent: available=6 returned=8 hits=6 planted=8 gate=6 exit=0
+pairs=[[mc,ns],[mx,ob],[ep,gp],[cb,fb],[dc,gc],[dp,ec],[ch,m2],[k1,o1]]
+original: available=7 returned=7 hits=7 planted=7 gate=5 exit=0
+pairs=[[gd,rf],[gr,wd],[bp,hf],[ma,sa],[ci,td],[me,pa],[ee,of]]
+```
+
+An independent agent replayed the saved responses, verified that inputs match corpus bytes and seed-42 IDs, and confirmed that pair identities were not leaked. Scratch mutations introducing a self-pair, duplicate pair or unknown ID each failed with exit 1. This is saved-output replication, not an independent new model sample.
+
+Interpretation: the planted-pair ranking gate survives on these two fixtures. It does not establish factual accuracy, novelty, or discovery value. Review found that the original `ci–td` result treats interest earned as an obligation/burden, which the source does not support. The independent extra `ch–m2` pair may be a valid unplanted analogy; `k1–o1` is a weaker adjacent-computing match. Planted labels are therefore neither a complete truth set nor a factuality score.
+
+The prompt also exposes the number of planted pairs through its requested result count (eight or seven), though it does not expose pair identities. A future holdout must use a fixed result budget, preserve source evidence, check unsupported transfers separately, and exercise the same candidate construction as the product. These experiments support further investigation of bounded direct judgments; they do not justify automatic merging, graph edits, or publication of model inferences as established facts.

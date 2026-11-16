@@ -1,0 +1,94 @@
+[
+  {
+    "command": [
+      "uv",
+      "run",
+      "--frozen",
+      "python",
+      "-I",
+      ".wiki/experiments/embedding-retrieval/e8_candidates.py",
+      ".wiki/experiments/embedding-retrieval/e6b_independent_corpus.py",
+      "18933"
+    ],
+    "stdout": "{\"available\": 6, \"candidate_pairs\": 186, \"corpus\": \"e6b_independent_corpus.py\", \"corpus_sha256\": \"b324bb9fe2a8ecb9ce972fd0ac8c559eb41f54cc7a2cec0e45920d063cc9d021\", \"gate\": 6, \"linked_analogy_excluded\": true, \"missing\": [[\"ch\", \"va\"], [\"pc\", \"tp\"]], \"notes\": 45, \"planted\": 8}\n",
+    "stderr": "",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "--frozen",
+      "python",
+      "-I",
+      ".wiki/experiments/embedding-retrieval/e8_candidates.py",
+      ".wiki/experiments/embedding-retrieval/e6_bridges.py",
+      "18933"
+    ],
+    "stdout": "{\"available\": 7, \"candidate_pairs\": 155, \"corpus\": \"e6_bridges.py\", \"corpus_sha256\": \"f37a96e79ebbadff64693a6e73a537409c9e45e0baf8ac62e61eeb0233434bc8\", \"gate\": 5, \"linked_analogy_excluded\": true, \"missing\": [], \"notes\": 34, \"planted\": 7}\n",
+    "stderr": "",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "--frozen",
+      "python",
+      "-I",
+      ".wiki/experiments/embedding-retrieval/e8_runtime_replication.py",
+      ".wiki/experiments/embedding-retrieval/e6b_independent_corpus.py",
+      "18933"
+    ],
+    "stdout": "{\"available\": 8, \"candidate_pairs\": 191, \"corpus\": \"e6b_independent_corpus.py\", \"disturbance\": \"runtime SimilarityIndex, artificial id titles, title.body queries\", \"gate\": 6, \"linked_analogy_excluded\": true, \"missing\": [], \"notes\": 45, \"planted\": 8}\n",
+    "stderr": "",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "--frozen",
+      "python",
+      "-I",
+      ".wiki/experiments/embedding-retrieval/e8_runtime_replication.py",
+      ".wiki/experiments/embedding-retrieval/e6_bridges.py",
+      "18933"
+    ],
+    "stdout": "{\"available\": 7, \"candidate_pairs\": 142, \"corpus\": \"e6_bridges.py\", \"disturbance\": \"runtime SimilarityIndex, artificial id titles, title.body queries\", \"gate\": 5, \"linked_analogy_excluded\": true, \"missing\": [], \"notes\": 34, \"planted\": 7}\n",
+    "stderr": "",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "--frozen",
+      "python",
+      "-I",
+      ".wiki/experiments/embedding-retrieval/e8_judge.py",
+      ".wiki/experiments/embedding-retrieval/e6b_independent_corpus.py",
+      ".wiki/experiments/embedding-retrieval/e8_independent_judgment.json",
+      "18933"
+    ],
+    "stdout": "{\"available\": 6, \"corpus\": \"e6b_independent_corpus.py\", \"gate\": 6, \"hits\": 6, \"pairs\": [[\"mc\", \"ns\"], [\"mx\", \"ob\"], [\"ep\", \"gp\"], [\"cb\", \"fb\"], [\"dc\", \"gc\"], [\"dp\", \"ec\"], [\"ch\", \"m2\"], [\"k1\", \"o1\"]], \"planted\": 8, \"returned\": 8}\n",
+    "stderr": "",
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "--frozen",
+      "python",
+      "-I",
+      ".wiki/experiments/embedding-retrieval/e8_judge.py",
+      ".wiki/experiments/embedding-retrieval/e6_bridges.py",
+      ".wiki/experiments/embedding-retrieval/e8_original_judgment.json",
+      "18933"
+    ],
+    "stdout": "{\"available\": 7, \"corpus\": \"e6_bridges.py\", \"gate\": 5, \"hits\": 7, \"pairs\": [[\"gd\", \"rf\"], [\"gr\", \"wd\"], [\"bp\", \"hf\"], [\"ma\", \"sa\"], [\"ci\", \"td\"], [\"me\", \"pa\"], [\"ee\", \"of\"]], \"planted\": 7, \"returned\": 7}\n",
+    "stderr": "",
+    "exit_code": 0
+  }
+]
