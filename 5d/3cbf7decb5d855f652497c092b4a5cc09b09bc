@@ -1,0 +1,23 @@
+Embedding-retrieval-records.md
+  s_055bf0a65c238a::t_dc6cef0a7cb5c1 80-87
+experiments/embedding-retrieval/e7_abstractions.json
+  s_055bf0a65c238a::t_c6eecc80fb909b 1-397
+experiments/embedding-retrieval/e7_mechanism.py
+  s_055bf0a65c238a::t_ca29f6b9431747 1-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5d3cbf7decb5d855f652497c092b4a5cc09b09bc",
+  "prompts": {},
+  "sessions": {
+    "s_055bf0a65c238a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c979245e-6f2a-4e62-88c7-b1c351a1f58a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
