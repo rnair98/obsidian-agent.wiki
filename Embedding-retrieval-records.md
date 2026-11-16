@@ -77,3 +77,11 @@ exit=1
 - Replay (independent agent): identical, exit 0.
 - Independent corpus (`e6b_independent_corpus.py`, written and tagged by the replaying agent; 8 planted analogies, adjacent-field decoys; gate ⌈5/7 × 8⌉ = 6): `precision@8 = 1/8`, exit 1. Planted pairs ranked 4, 22, 24, 34, 39, 54, 176, 342 of 978; two scored below zero because their tags embedded as more similar than their notes.
 - Interpretation: falsified on an independent corpus. bge-small places most tags at cosine 0.5–0.65, so the tag penalty swamps a signal of a few hundredths, and the original 5/7 likely depended on the author repeating words within each analogy. Embeddings of notes as written track shared wording and topic, not shared structure.
+
+## E7: embed LLM-written domain-free mechanisms (`e7_mechanism.py`)
+
+- Hypothesis: rewriting each note as a domain-free mechanism (configured OpenAI model, `gpt-6.1-sol`), embedding the rewrites, and ranking E6's candidate pairs by their cosine puts ≥ ⌈5/7 × planted⌉ planted analogies in the top `planted`. Falsifier: fewer.
+- Raw rewrites: `e7_abstractions.json` (a replay with this file skips the API).
+- Observation, independent corpus: `precision@8 = 1/8 gate=6`, exit 1; planted ranks 3, 9, 38, 54, 63, 71, 143, 296 of 978. Top pairs: cooking ~ pottery 0.815, pottery ~ immunology 0.806.
+- Observation, original corpus: `precision@7 = 1/7 gate=5`, exit 1; planted ranks 2, 30, 33, 36, 72, 75, 274 of 547.
+- Interpretation: falsified on both. Abstract rewrites converge on generic causal vocabulary, so unrelated notes also look alike. Embedding similarity, raw or abstracted, does not rank cross-domain analogies; an LLM must judge candidate pairs directly.

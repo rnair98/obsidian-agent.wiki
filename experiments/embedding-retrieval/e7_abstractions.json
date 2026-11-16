@@ -1,0 +1,397 @@
+{
+ "8461099788a097f6ff0e4e3c044da65a29ff31bad6a9ae643a4b5b89a029e88b": {
+  "note": "Antibodies bind antigens on a pathogen and mark it for destruction.",
+  "mechanism": "One entity attaches to specific features of another, marking the latter for removal.",
+  "model": "gpt-6.1-sol"
+ },
+ "32a623ed65f293ec62c1a0aadcc447adce0481fcd7cb86259827e425841d0464": {
+  "note": "T cells kill infected cells that display foreign peptides.",
+  "mechanism": "One unit eliminates another when the latter displays a sign of an outside presence.",
+  "model": "gpt-6.1-sol"
+ },
+ "6e921cdfbe0957f81c063e8985fcdb5c25235d9084c5a0162313085d0f18df44": {
+  "note": "Sailboats tack in a zigzag to make progress upwind.",
+  "mechanism": "When direct movement toward a goal is constrained, alternating between angled paths cancels sideways displacement while accumulating progress toward the goal.",
+  "model": "gpt-6.1-sol"
+ },
+ "f4a13da0ba20a556d07d51d4aa88a5d6981f8650673e209f40970b71a1fe5fe2": {
+  "note": "A circuit breaker stops calling a failing service so one failure does not cascade through the whole system.",
+  "mechanism": "Failure in one part triggers a halt in attempts to use it, preventing that failure from spreading to other parts.",
+  "model": "gpt-6.1-sol"
+ },
+ "9a490ed5c14dacf019370d4e952c11d938decd90bef8ed9a3ca51412e8a6910e": {
+  "note": "Chaos engineering injects small controlled failures into production so the system learns to survive real outages.",
+  "mechanism": "Small, controlled disruptions reveal weaknesses, enabling adjustments that improve resilience to larger disruptions.",
+  "model": "gpt-6.1-sol"
+ },
+ "6b7c7efeae71e19fccf33d46c2fe3c0ac03d95a59baa747352bd39d6c3e248d0": {
+  "note": "Fungi and bacteria decompose dead organisms and return their nutrients to the soil for reuse.",
+  "mechanism": "Breakdown releases previously bound components into a shared pool, making them available for reuse.",
+  "model": "gpt-6.1-sol"
+ },
+ "10cfeac3e15bb2a31645f30274755ca8714ef717d10176ff2e1aa04d702133c2": {
+  "note": "DNA polymerase proofreads each new strand, detecting and repairing mismatched bases.",
+  "mechanism": "As a copy is built, each new addition is checked against the original, and any mismatch is corrected.",
+  "model": "gpt-6.1-sol"
+ },
+ "8c9e44b3dbcb883c3dee3ba50bf9b57e92e04611738afc4c31417cd73764b710": {
+  "note": "Keystone species like sea otters hold a food web together; removing them collapses it.",
+  "mechanism": "A disproportionately influential part stabilizes an interconnected whole; removing it triggers cascading failures that collapse the whole.",
+  "model": "gpt-6.1-sol"
+ },
+ "6de36b9df6dd9a70a336e9f6592e6225c7d3ef791613eb27b1671a3c5b3aa740": {
+  "note": "Predator and prey populations oscillate as each limits the other.",
+  "mechanism": "As one quantity increases, it reduces another; that reduction then limits the first, allowing the second to recover and the cycle to repeat.",
+  "model": "gpt-6.1-sol"
+ },
+ "f566c2164c82686374fcbf1fdf45cffea099c090f806b8372e0a59bc959a547b": {
+  "note": "Serif fonts add small strokes at the ends of letters.",
+  "mechanism": "Adding small extensions at endpoints increases local detail.",
+  "model": "gpt-6.1-sol"
+ },
+ "922ce41840ac3083a10ade72f5af5a3a875c78ba55016da5bdd56af8d2619d95": {
+  "note": "Error-correcting codes add parity bits so the receiver can detect and repair corrupted bits.",
+  "mechanism": "Adding redundancy creates constraints that reveal deviations and guide restoration of the intended state.",
+  "model": "gpt-6.1-sol"
+ },
+ "f78a69895fc6a891ce100c9849b2e9b0465862b27c73e12f0d09ef05d2c85aeb": {
+  "note": "An infectious disease spreads as each infected person passes it to a few contacts until most of the population is reached.",
+  "mechanism": "Each affected unit causes a few connected units to become affected, repeating until most units are affected.",
+  "model": "gpt-6.1-sol"
+ },
+ "83b204e8eefec26f703281f214145e2a2f14737db3ab41e5bf36ffec56f1d26e": {
+  "note": "Inflation erodes purchasing power as prices rise across the economy.",
+  "mechanism": "As more units are required to obtain the same quantity, each unit can obtain less.",
+  "model": "gpt-6.1-sol"
+ },
+ "5aaf5be98b8897723b313704bbfdafa1a4a1a6ed18595d7127725c1e11a85afb": {
+  "note": "Central banks raise interest rates to cool inflation.",
+  "mechanism": "A regulating agent strengthens a constraint to slow an unwanted increase.",
+  "model": "gpt-6.1-sol"
+ },
+ "78ca68e35c274cece28dd9c7b1f53f47b1e08641c3d374116bb431293bded42a": {
+  "note": "Cable knitting crosses stitches to form twisted patterns.",
+  "mechanism": "Crossing elements over one another produces a twisted arrangement.",
+  "model": "gpt-6.1-sol"
+ },
+ "46191c4813c748c370240d6c0721abb4ec99c8dfbc0ab7f5defd03ff0fb694e1": {
+  "note": "Firebreaks are cleared strips of land that stop a wildfire from spreading to the rest of the forest.",
+  "mechanism": "Removing a narrow portion of a continuous whole creates a gap that prevents a spreading process from reaching the rest.",
+  "model": "gpt-6.1-sol"
+ },
+ "204543bf1b069008bc3cbaf1f34ce56183a535def9bc19a6692188d4bb0157f9": {
+  "note": "Garbage collection reclaims memory that no live object references and returns it for reuse.",
+  "mechanism": "When an occupied portion is no longer linked to anything still in use, it is released and made available again.",
+  "model": "gpt-6.1-sol"
+ },
+ "768e0c0c12be3c3fa49f52ad3bb8936e0b58532b8602575b77f54c9e2e3d48da": {
+  "note": "Gossip protocols spread an update as each node tells a few random peers, reaching every node in logarithmic rounds.",
+  "mechanism": "Something new spreads as each recipient passes it to a few randomly chosen others, multiplying its reach so that reaching everyone requires only logarithmically more steps as the total number involved increases.",
+  "model": "gpt-6.1-sol"
+ },
+ "8bcb078b4dc2d819464dac32a811264ef4974e54217a55e7f96669ea7d815316": {
+  "note": "A compiler's register allocator assigns variables to a limited set of CPU registers.",
+  "mechanism": "Items are assigned to a limited set of locations, so available capacity constrains how many can be held at once.",
+  "model": "gpt-6.1-sol"
+ },
+ "1ea5fa4b2d46cb9cca858e70f3d2a97abdd88a075cba627a4264d8339029e3fd": {
+  "note": "Compiler optimizations inline small functions to remove call overhead.",
+  "mechanism": "Putting a small action directly where it is needed removes the extra work of reaching it through a separate step and returning afterward.",
+  "model": "gpt-6.1-sol"
+ },
+ "725761100e01274e11cfb0e6606127118ffe74814b5ae1be2ec95ef1c3ba2b10": {
+  "note": "Braising cooks tough meat slowly in liquid until it turns tender.",
+  "mechanism": "A sustained, moderate input gradually weakens internal connections, reducing the whole\u2019s resistance to deformation.",
+  "model": "gpt-6.1-sol"
+ },
+ "881c39fedd4383bc99f21658a0e42320efb1f166c99e9e999984cce5c33094d3": {
+  "note": "A load balancer sends each incoming request to the least busy server.",
+  "mechanism": "Each new unit is directed to whichever recipient currently has the least ongoing work.",
+  "model": "gpt-6.1-sol"
+ },
+ "4efb5d6bd0e8349b1f6d604de35f39872cb64b62ca0584fe07f8b2aa1965a316": {
+  "note": "Overfitting happens when a model memorizes training noise and fails on new data.",
+  "mechanism": "As incidental details gain influence, agreement with familiar cases improves while reliability in unfamiliar cases declines.",
+  "model": "gpt-6.1-sol"
+ },
+ "e4e911bb91f35f9b60f86e9e8344d6e275cf4d8ed25a180a339d01026ec285fd": {
+  "note": "Dropout randomly disables neurons during training to reduce overfitting.",
+  "mechanism": "Randomly disabling some parts during adjustment limits reliance on particular parts, reducing excessive adaptation to familiar cases.",
+  "model": "gpt-6.1-sol"
+ },
+ "e5f5cd628d8e7741a1eee7b53e867d6ee5ade3a1019951551ce4c4c9786eaf60": {
+  "note": "Kiln firing hardens clay into ceramic.",
+  "mechanism": "Sustained input drives an irreversible change that increases resistance to deformation.",
+  "model": "gpt-6.1-sol"
+ },
+ "daa7b77f25493b8be1982bf4981bedaecb4ff635d85b774f6e1f4030f68edbdd": {
+  "note": "Market competition weeds out inefficient firms; survivors are those whose products fit customer demand.",
+  "mechanism": "Competition eliminates less efficient alternatives, while those whose outputs fit external requirements persist.",
+  "model": "gpt-6.1-sol"
+ },
+ "4695709885ebc9c401993b058bae11d2b70606facc1c79dbd033420b2ad0bb6c": {
+  "note": "A mutex lets only one thread enter the critical section at a time; the others wait their turn.",
+  "mechanism": "While one is inside, all others must wait; when it leaves, another may enter.",
+  "model": "gpt-6.1-sol"
+ },
+ "a81564d89a2800fc628050866f1eef0d2054a92c84a87591111d9f3ebcf166ed": {
+  "note": "TCP retransmits lost packets after a timeout to guarantee delivery.",
+  "mechanism": "When confirmation does not arrive within a set interval, the unconfirmed item is sent again so that loss does not prevent eventual receipt.",
+  "model": "gpt-6.1-sol"
+ },
+ "e1df1e1df627be8cec0f6a18be354eb364f5d457ee75841f7bee8c89d7861869": {
+  "note": "Routers forward packets along the shortest path in a routing table.",
+  "mechanism": "Each item is passed onward along the shortest listed sequence of steps to its destination.",
+  "model": "gpt-6.1-sol"
+ },
+ "33f17ffc00c51a35eb9593044e6131f2fe0af21c894027de99e79f3369da2786": {
+  "note": "Gothic cathedrals use flying buttresses to support tall walls.",
+  "mechanism": "An external support redirects outward forces, limiting sideways displacement and allowing greater height.",
+  "model": "gpt-6.1-sol"
+ },
+ "7a32d3f90603d0763ae919b76815ce1d7cf6008b945b80f7429615c4c70670cf": {
+  "note": "Natural selection removes less fit organisms; survivors are those whose traits suit the environment.",
+  "mechanism": "Prevailing conditions eliminate less compatible variants, leaving those better matched to those conditions.",
+  "model": "gpt-6.1-sol"
+ },
+ "61daaa2fd7dc310003e804a1f5c24b089dcb942302ef97aa5aa50d71075fa5a5": {
+  "note": "The OS scheduler assigns threads to CPU cores using time slices.",
+  "mechanism": "A coordinating process shares limited capacity among competing activities by assigning each a bounded turn.",
+  "model": "gpt-6.1-sol"
+ },
+ "df767b39185783079611f527fed83cb85c45bf7c14e1a9101af0c469cb436ac8": {
+  "note": "Virtual memory maps each process's addresses to physical pages.",
+  "mechanism": "An intermediate relation links locally defined references to corresponding underlying locations.",
+  "model": "gpt-6.1-sol"
+ },
+ "0c1480a6c9feabdfa811cf103454fd2a477930d9e7a22aa45792e1bf487fdeae": {
+  "note": "A neutron star is the collapsed core of a massive star.",
+  "mechanism": "The central part of a large whole collapses, leaving a compact remnant.",
+  "model": "gpt-6.1-sol"
+ },
+ "012436dde8b5659a1b2975d49182000db413df6acd341511e348af4c6544d77a": {
+  "note": "A one-lane bridge lets only one direction of cars cross at a time; the others wait at a signal.",
+  "mechanism": "Access is limited to one direction at a time, so opposing demand must wait until access switches.",
+  "model": "gpt-6.1-sol"
+ },
+ "61136b1375214874cdb0542f679e740c67a54accf146fa73d70a1fdc2f2916aa": {
+  "note": "A p-value is the probability of data this extreme if the null hypothesis is true.",
+  "mechanism": "Under a given assumption, the value expresses the chance of an outcome at least as extreme as the one observed.",
+  "model": "gpt-6.1-sol"
+ },
+ "e51de4681eb011ce6e608bceed81f633e89b7e58dc0fbfdf449df89b1da3381d": {
+  "note": "Confidence intervals give a range likely to contain the true parameter.",
+  "mechanism": "Limited information constrains how precisely an unknown value can be located, so a range is used to express where it is likely to lie.",
+  "model": "gpt-6.1-sol"
+ },
+ "bb5eaa84d7abd4fe7e9a7966efd71483c8a0d50cc200f1f862fd48b6ddd10c38": {
+  "note": "Ballet dancers spot a fixed point to avoid dizziness during turns.",
+  "mechanism": "Repeatedly returning to a stable reference during ongoing change limits the buildup of disorientation.",
+  "model": "gpt-6.1-sol"
+ },
+ "6bdefd6febd8361f613a6e2cb40d48a1accb09aaac147caeeea2bf150bc6827c": {
+  "note": "Percolation threshold: once enough sites are open, a connected path suddenly spans the whole lattice.",
+  "mechanism": "When the proportion of connectable parts passes a threshold, local links join into a continuous connection across the whole.",
+  "model": "gpt-6.1-sol"
+ },
+ "d749c208b8e07c7a1d58e1637a763138a74ba2901608d069a0509d095a7260ec": {
+  "note": "Shoppers at a supermarket join the shortest checkout queue.",
+  "mechanism": "Each new arrival joins the smallest group, increasing its size and making other groups relatively more attractive to later arrivals.",
+  "model": "gpt-6.1-sol"
+ },
+ "b7830319d9b2bd287cfa7d4b740a3b787b54e867d7b0f9ae058e8893deb8ee8c": {
+  "note": "Social tipping point: once enough people adopt a norm, it suddenly spreads through the whole population.",
+  "mechanism": "As uptake accumulates, it encourages further uptake; once a threshold is crossed, this reinforcing feedback drives rapid spread throughout the system.",
+  "model": "gpt-6.1-sol"
+ },
+ "2d96252279a0a926f545be3d1b2c64bae5a6c17ee02c96327891d059e0922734": {
+  "note": "Vaccination exposes the immune system to a weakened pathogen so it learns to resist the real infection.",
+  "mechanism": "Exposure to a weaker challenge creates a lasting change that improves resistance to a stronger, similar challenge later.",
+  "model": "gpt-6.1-sol"
+ },
+ "41e120cf4700b75bb55d5ec20de83564ac907a7bd7f90a760fd391764671a8ec": {
+  "note": "Public-key encryption lets anyone encrypt a message that only the private key holder can decrypt.",
+  "mechanism": "A freely available means lets anyone transform something into a restricted form, while a separate, exclusive means allows only its holder to recover the original.",
+  "model": "gpt-6.1-sol"
+ },
+ "d2dbfb2563ac6d1bc01e291b7b86c44a8e431125ba13d40fb9a5b55caba952f8": {
+  "note": "Hash functions map inputs to fixed-size digests that are hard to invert.",
+  "mechanism": "A process turns inputs of varying size into results of fixed size, making the original input difficult to recover from the result.",
+  "model": "gpt-6.1-sol"
+ },
+ "9cc651b5746390299c13127f1ab9e8d88137e0303a3eca21f3154446c35a7743": {
+  "note": "Tonal languages use pitch to distinguish word meanings.",
+  "mechanism": "Variation in one feature causes otherwise similar patterns to carry different meanings.",
+  "model": "gpt-6.1-sol"
+ },
+ "9923082ade33d2326072a17d37a1f8bb7438f6639c579c1a7fde7e8eeb35208b": {
+  "note": "Confirmation bias favors evidence that supports existing beliefs.",
+  "mechanism": "What is already accepted gives greater weight to what agrees with it, reinforcing what is already accepted.",
+  "model": "gpt-6.1-sol"
+ },
+ "715a60ea617bc9803601c10160e822a7614483b675c050a56980fd10d1535044": {
+  "note": "Anchoring makes the first number heard skew later estimates.",
+  "mechanism": "An initial value becomes a reference point that pulls later judgments toward it.",
+  "model": "gpt-6.1-sol"
+ },
+ "1ba8b0e94939c11ba02731dba8b92e87bbc54aad9b07d7262fb4ac08233a45fc": {
+  "note": "Granite forms from slowly cooled magma deep underground.",
+  "mechanism": "A slow decrease in internal activity allows freely moving parts to settle into a stable, fixed arrangement.",
+  "model": "gpt-6.1-sol"
+ },
+ "da669a1bd311502ca48b78bf424f312e82b34af503ceacd1e4ccb6561bb37f3a": {
+  "note": "Backpressure in streaming pipelines. Slow consumers signal producers to slow down.",
+  "mechanism": "When a later step cannot keep up, it signals earlier steps to slow down, limiting accumulation.",
+  "model": "gpt-6.1-sol"
+ },
+ "21c7a9f33c0051f361768353785b7ba2902172205d63d4a5caf61b158034f686": {
+  "note": "Bottleneck determines system throughput. The slowest stage limits output.",
+  "mechanism": "The slowest step limits the overall rate of completion.",
+  "model": "gpt-6.1-sol"
+ },
+ "c033ab073a63b952b09c6044c44df9b52caa3622b3b10ad6e5adac57b51b8cc2": {
+  "note": "Caching trades memory for latency. Stored results avoid recomputation.",
+  "mechanism": "Keeping prior results occupies capacity but avoids repeating work, reducing delay.",
+  "model": "gpt-6.1-sol"
+ },
+ "833e075cffd995e5d415bccb73d36593b91c885da465e59ed65c026d904f2fbf": {
+  "note": "Cache invalidation is hard. Stale entries must be evicted.",
+  "mechanism": "As underlying conditions change, retained information can become outdated, so maintaining consistency requires identifying and removing what no longer matches.",
+  "model": "gpt-6.1-sol"
+ },
+ "64e7ab9956221bcbf16a421ecf76e9c42c5efa0f2a21c23809daab39da081625": {
+  "note": "Sourdough needs a mature starter. Wild yeast leavens dough over hours.",
+  "mechanism": "A sufficiently developed initial input is required, and its sustained activity causes gradual expansion over time.",
+  "model": "gpt-6.1-sol"
+ },
+ "5fb0978984ff6fcfc4b8100918f7c4deeece710b7173043d984b478f603a07aa": {
+  "note": "Compound interest grows exponentially. Interest is earned on interest.",
+  "mechanism": "Each increase is proportional to the accumulated total and adds to it, making subsequent increases larger.",
+  "model": "gpt-6.1-sol"
+ },
+ "43a04a4a82490aff3202957dd7d9b181fc736234827d347b18b5401fdd567a7f": {
+  "note": "Exploration-exploitation tradeoff in bandits. Try new arms or exploit the best known.",
+  "mechanism": "Choosing the best-known option favors immediate gains, while trying less-known options adds information that may improve later choices; each choice limits opportunities for the other.",
+  "model": "gpt-6.1-sol"
+ },
+ "cb891c4d4571ad20decf0c7cf9767f7dcde9feaa46aeb3b408da6a37b761ecdd": {
+  "note": "Gene duplication buffers mutations. Spare copies keep function when one breaks.",
+  "mechanism": "Adding interchangeable copies reduces the impact of individual failures because the remaining copies preserve the overall function.",
+  "model": "gpt-6.1-sol"
+ },
+ "8622816050fe0ae2aefcfb4933de217b0cfa49dcd58bd46a4340715dd9c8e8ac": {
+  "note": "Gradient descent follows the steepest slope downhill on the loss surface.",
+  "mechanism": "At each step, the current state changes in the direction that most rapidly decreases the quantity being minimized.",
+  "model": "gpt-6.1-sol"
+ },
+ "27e5f1efeba6384fb581eb653707976930469f2a55cf9cdc462b7013ece3e1a3": {
+  "note": "Negative feedback in hormone regulation. Rising output suppresses its own production.",
+  "mechanism": "As output rises, it reduces its own production, limiting further increases.",
+  "model": "gpt-6.1-sol"
+ },
+ "c1883d4a3cd2d7828a3b837079c8148f42707ebfc0f54ca38640a69e3f84bc31": {
+  "note": "Idempotent operations are safe to retry; twice equals once.",
+  "mechanism": "Once an action has taken effect, repeating it produces no additional change.",
+  "model": "gpt-6.1-sol"
+ },
+ "ba5a2577a5dac113983f7438074e7f84d73e5b4d8fb69667dc55411536437f9b": {
+  "note": "Exponential backoff spaces out retries to ease load.",
+  "mechanism": "After each unsuccessful attempt, the wait before the next grows by a fixed factor, reducing how often attempts occur and the pressure they create.",
+  "model": "gpt-6.1-sol"
+ },
+ "719d05af5e1d3a06413c5fe2c48f15a17935d2e03af545de8a3b4573a44e3803": {
+  "note": "Tides follow the moon. Gravity pulls ocean water into two bulges.",
+  "mechanism": "An external pull redistributes what it acts on into two opposing accumulations, whose positions track the source of the pull.",
+  "model": "gpt-6.1-sol"
+ },
+ "6d080bf3c4eac456722ef4fdfbf59c0a344424fe3a0c9c898f44aaae61f75c4f": {
+  "note": "Little's law: items in a system equal arrival rate times time in system.",
+  "mechanism": "The average amount present equals the average rate of entry multiplied by the average time spent inside.",
+  "model": "gpt-6.1-sol"
+ },
+ "52378673a4fdbc9e446cca8ab3362809964a6bbb2793b94bb05871bca6ed2e0a": {
+  "note": "Utilization near 100% makes queueing delay explode.",
+  "mechanism": "As demand approaches the maximum that can be handled, the margin for absorbing fluctuations vanishes, causing waiting to grow sharply.",
+  "model": "gpt-6.1-sol"
+ },
+ "6e6650149ac1f7d059759abb4f9f026ba29cfadb2d40bda45040d8274967755c": {
+  "note": "Photosynthesis converts light into chemical energy in chloroplasts.",
+  "mechanism": "An external input is converted into a usable form within an internal compartment.",
+  "model": "gpt-6.1-sol"
+ },
+ "08bed079fb231d54bde8c961a9faf4414b5c88b7125476ada3a67ec39019f45e": {
+  "note": "Liebig's law of the minimum. Growth is limited by the scarcest resource.",
+  "mechanism": "Increase is constrained by whichever necessary input is least available relative to what is required, even when all other inputs are abundant.",
+  "model": "gpt-6.1-sol"
+ },
+ "e603b70468a861781840b293a44c8113adcca92bed12f3691b012ef3e66aefa5": {
+  "note": "Metallurgical annealing relieves crystal defects. Slow cooling settles atoms.",
+  "mechanism": "Gradually reducing internal activity allows parts to settle into a more stable arrangement, reducing internal irregularities.",
+  "model": "gpt-6.1-sol"
+ },
+ "b9874dd60a5db9aeef5d58e6c3199621f088dcc8482680bcd7f93142181970c0": {
+  "note": "Matthew effect in scientific reward. Eminent scientists receive disproportionate credit.",
+  "mechanism": "Accumulated recognition attracts a disproportionate share of further recognition, creating a feedback loop that amplifies existing advantages.",
+  "model": "gpt-6.1-sol"
+ },
+ "a98a2e59907104124c2a6c30a37efcc4fb25bbbbe23abcfea293ba4bfbafb20e": {
+  "note": "Optimal foraging theory. Animals leave a patch when its yield falls below average.",
+  "mechanism": "As returns from the current option decline, a switch occurs when they fall below the average return across available options.",
+  "model": "gpt-6.1-sol"
+ },
+ "40134ba30ca65af8da4e62142f6ae3c1d5d8d79e1650dc0d43513efce7df49b8": {
+  "note": "Preferential attachment drives citation inequality. Well-cited papers attract more citations.",
+  "mechanism": "Existing gains increase the likelihood of further gains, amplifying differences over time.",
+  "model": "gpt-6.1-sol"
+ },
+ "5d84452d45c6d78853f7522542ed1898e45cc21e8dfc30b3bace7db4c6b732f7": {
+  "note": "Redundancy improves fault tolerance. Spare components keep a system running.",
+  "mechanism": "When several parts can serve the same role, the failure of one does not prevent the whole from continuing to function.",
+  "model": "gpt-6.1-sol"
+ },
+ "8278a8449e833c38b6ea2d708683cf405bee5a769ee287152aedcb7684bbe60a": {
+  "note": "Spaced repetition improves long-term recall by reviewing before forgetting.",
+  "mechanism": "Repeated reinforcement, timed to occur before a state fades, makes that state persist longer.",
+  "model": "gpt-6.1-sol"
+ },
+ "7c9bcc1efa445d5f5cf21d1457818e0874a042e30108cf9fbd9a5fb9b05240e5": {
+  "note": "Sleep consolidates memories by replaying the day's learning.",
+  "mechanism": "Repeated reactivation of newly acquired patterns makes them more stable over time.",
+  "model": "gpt-6.1-sol"
+ },
+ "15a0655a696c3569e3c1f9ad88d70fd13bf586c7e29417feab718e5761e71277": {
+  "note": "Rust's borrow checker rejects data races at compile time.",
+  "mechanism": "Before actions begin, a check rejects arrangements that could allow one action to change something while another accesses it without coordination.",
+  "model": "gpt-6.1-sol"
+ },
+ "6908a2191ce08eaf30c3b5bd441f3113a18dafe73f0b6fade7358e1c47f9661a": {
+  "note": "Simulated annealing escapes local minima. Random moves shrink as temperature falls.",
+  "mechanism": "Random changes allow escape from states where small changes offer no improvement. As a controlling value falls, the changes become smaller.",
+  "model": "gpt-6.1-sol"
+ },
+ "f9a39bbd188d6b27095b0e914716be76ac3615ff40ab95f153bab3d7a4462ca3": {
+  "note": "Technical debt compounds like interest. Shortcuts make later changes costlier.",
+  "mechanism": "Reducing effort now creates an accumulating burden that makes later adjustments increasingly costly.",
+  "model": "gpt-6.1-sol"
+ },
+ "290a19fbaebb10203ee0c5d426004819d9dcdebf3c10fb33422738b675c6d2d4": {
+  "note": "Write-ahead logging makes databases durable: the log is written first.",
+  "mechanism": "What is about to change is recorded and preserved before the change is applied, allowing the intended result to be restored after an interruption.",
+  "model": "gpt-6.1-sol"
+ },
+ "98a588414e695f54efc94185c90d5aee4f1683dbc6c810c04a8a0fc5ed3e65e2": {
+  "note": "B-tree indexes keep keys sorted so range scans read contiguous pages.",
+  "mechanism": "Keeping items in order places those within a chosen range together, allowing them to be accessed consecutively.",
+  "model": "gpt-6.1-sol"
+ },
+ "0d4a23765d8ca454bcb2481aa1af4d3a9a22385302e7be3c8582f933a9c617dd": {
+  "note": "The violin's sound comes from bowed strings vibrating a hollow body.",
+  "mechanism": "A sustained input causes one part to move repeatedly, and that motion drives a connected part to spread the resulting disturbance outward.",
+  "model": "gpt-6.1-sol"
+ },
+ "316d03ffb33851d50f3ee2c1ae4d2b19696e020fbbbb768b7b7347bef2d1eea4": {
+  "note": "Water drainage follows steepest descent. Runoff takes the steepest path downhill.",
+  "mechanism": "Movement follows the direction of the greatest local decrease.",
+  "model": "gpt-6.1-sol"
+ }
+}
