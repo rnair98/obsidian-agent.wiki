@@ -63,3 +63,17 @@ exit=1
 ```
 
 - Interpretation: falsified twice. Cosine tracks topic and word overlap, not whether two notes make the same claim. Unrelated pairs stayed at or below 0.553 in both fixtures, so `vault similar` uses 0.5 as a floor for candidates, and the agent decides duplicate, related, or analogy from the text.
+
+## E6: bridge candidates by raw cosine (`e6_bridges.py`)
+
+- Hypothesis: note pairs with different domain tags, not linked within 2 hops, ranked by cosine, put ≥ 5 of 7 planted, unlinked cross-domain analogies in the top 7. Falsifier: < 5.
+- Observation: `precision@7 = 2/7`, exit 1. Most top pairs joined adjacent computing fields with different tags (caching ~ retries, idempotence ~ redundancy).
+- Interpretation: falsified. A different tag is not a different field.
+
+## E6b: bridge candidates by surprise (`e6b_surprise.py`)
+
+- Hypothesis: ranking the same pairs by `cos(note_x, note_y) - cos(tag_x, tag_y)`, with tags embedded as words, puts ≥ 5 of 7 planted analogies in the top 7. Falsifier: < 5.
+- Observation: `precision@7 = 5/7`, exit 0; top pair gradient descent ~ water drainage at 0.248.
+- Replay (independent agent): identical, exit 0.
+- Independent corpus (`e6b_independent_corpus.py`, written and tagged by the replaying agent; 8 planted analogies, adjacent-field decoys; gate ⌈5/7 × 8⌉ = 6): `precision@8 = 1/8`, exit 1. Planted pairs ranked 4, 22, 24, 34, 39, 54, 176, 342 of 978; two scored below zero because their tags embedded as more similar than their notes.
+- Interpretation: falsified on an independent corpus. bge-small places most tags at cosine 0.5–0.65, so the tag penalty swamps a signal of a few hundredths, and the original 5/7 likely depended on the author repeating words within each analogy. Embeddings of notes as written track shared wording and topic, not shared structure.
