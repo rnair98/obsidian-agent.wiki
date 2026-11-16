@@ -1,0 +1,260 @@
+{
+  "notes": [
+    {
+      "id": "n75306",
+      "domain": "nuclear-structure",
+      "title": "Binding energy is not a decay lifetime",
+      "body": "Nuclear binding energy is the energy required to separate a nucleus into free nucleons. A binding-energy comparison can help determine whether a reaction releases energy, but it does not by itself supply the reaction rate or the lifetime of an unstable nucleus."
+    },
+    {
+      "id": "n56474",
+      "domain": "audio-signal-processing",
+      "title": "Amplitude quantization error",
+      "body": "Rounding a sampled waveform to a finite set of amplitude levels introduces quantization error. More amplitude levels reduce the rounding step under the same full-scale range. They do not increase the sampling rate or resolve a frequency ambiguity already caused by undersampling."
+    },
+    {
+      "id": "n89892",
+      "domain": "agricultural-observation",
+      "title": "Rainfall confounds a farm comparison",
+      "body": "If farms using a fertilizer also receive more rain, an observed yield difference mixes the fertilizer association with environmental differences. A larger observational sample reduces sampling noise but does not by itself remove the systematic association between treatment and rainfall."
+    },
+    {
+      "id": "n68602",
+      "domain": "hydraulic-modeling",
+      "title": "A tank with a linear drain law",
+      "body": "Assume a vertical tank with constant cross-sectional area A and an outlet whose volume flow is c times the liquid height h. With no inflow, conservation gives A*dh/dt=-c*h, so the level relaxes toward zero. This ideal linear outlet law does not describe the square-root discharge of a simple gravity-fed hole."
+    },
+    {
+      "id": "n67531",
+      "domain": "magnetic-materials",
+      "title": "Reversible paramagnetic response",
+      "body": "An ideal paramagnet in the weak-field regime has magnetization proportional to the applied field at fixed temperature. In this approximation, removing the field removes the magnetization and the response retraces the same line. Ferromagnetic remanence cannot be inferred from the fact that both materials respond to a field."
+    },
+    {
+      "id": "n38012",
+      "domain": "financial-market-models",
+      "title": "A bid-ask spread breaks reversible conversion",
+      "body": "A dealer buys at a bid and sells at a higher ask. Converting currency and immediately reversing the trade can lose money solely through the spread. Such a loss does not contradict absence of profitable arbitrage because the two directions use different rates."
+    },
+    {
+      "id": "n74309",
+      "domain": "bookkeeping",
+      "title": "Balanced entries in a double-entry ledger",
+      "body": "Every recorded transaction posts equal total debit and credit amounts. Summing those postings preserves equality of the ledger totals; an unequal posting leaves a detectable imbalance. Balance alone does not reveal an omitted transaction, a fabricated balanced entry, or an amount assigned to the wrong account."
+    },
+    {
+      "id": "n59702",
+      "domain": "experimental-design",
+      "title": "Blocking improves precision without creating treatment by itself",
+      "body": "An experiment can group units by a known pre-treatment variable and randomize treatment within each group. This restricts chance imbalance on that variable. Merely grouping units without assigning an intervention supplies no randomized treatment contrast."
+    },
+    {
+      "id": "n57674",
+      "domain": "packet-networking",
+      "title": "Packet header overhead per delivered payload",
+      "body": "A packet format with H fixed header bytes and P payload bytes uses H/P header bytes per payload byte. Packing more useful bytes into each permitted frame reduces this ratio. Holding data until a larger packet can be formed adds delay, and the maximum transmission unit limits aggregation. Loss recovery and variable protocol overhead are outside this simple calculation."
+    },
+    {
+      "id": "n29826",
+      "domain": "analog-electronics",
+      "title": "A resistor-capacitor relaxation model",
+      "body": "For an ideal capacitor discharging through a fixed resistor, voltage obeys dV/dt=-V/(R*C). The voltage approaches zero exponentially with time constant R*C. Leakage paths, nonlinear components, and time-varying parameters are excluded."
+    },
+    {
+      "id": "n47328",
+      "domain": "ceramic-production",
+      "title": "Amortizing a fixed kiln-cycle setup",
+      "body": "Consider a kiln process with the same setup cost for any safely loaded batch within its capacity. If that setup cost is C and the batch contains m acceptable pieces, the setup contribution per piece is C/m. Filling a larger load can lower this component, but waiting to assemble it increases lead time. Variable energy use and rejects must be accounted for separately."
+    },
+    {
+      "id": "n33215",
+      "domain": "thermal-engineering",
+      "title": "Ideal heat-engine efficiency limit",
+      "body": "A reversible engine operating between hot and cold reservoirs has efficiency 1-T_c/T_h when temperatures use an absolute scale. This is an upper bound for that two-reservoir setting. A probability normalization over microscopic states is not itself an engine-efficiency calculation."
+    },
+    {
+      "id": "n63880",
+      "domain": "nuclear-physics",
+      "title": "Radioactive decay of an isolated population",
+      "body": "For an isotope with a fixed decay constant, an undecayed nucleus has the same chance of disintegrating in the next short interval regardless of its age. The expected number remaining falls exponentially; after each half-life, half of that expected population remains. This concerns independent decay, not a chain reaction."
+    },
+    {
+      "id": "n68501",
+      "domain": "electrical-measurement",
+      "title": "Stored energy in a capacitor",
+      "body": "An ideal capacitor at voltage V stores energy C*V*V/2. Its two terminals can have opposite charges while the device stores nonzero energy. Equality of incoming and outgoing steady currents at another junction does not determine this stored energy."
+    },
+    {
+      "id": "n57985",
+      "domain": "customer-analytics",
+      "title": "Repeated renewal opportunities create a discrete schedule",
+      "body": "If a contract permits cancellation only at annual renewal, departures occur at those opportunities rather than continuously throughout the year. An apparent dip at an anniversary can reflect the contract schedule. It does not establish a constant instantaneous cancellation rate."
+    },
+    {
+      "id": "n96300",
+      "domain": "bookkeeping",
+      "title": "A balanced misclassification",
+      "body": "An expense posted to the wrong expense account can still have an equal offsetting credit. The trial balance remains equal even though the classification is false. Agreement of debit and credit totals is therefore a consistency check, not a complete audit of recorded meaning."
+    },
+    {
+      "id": "n46844",
+      "domain": "web-product-observation",
+      "title": "Before-and-after conversion during a seasonal change",
+      "body": "A store that replaces its landing page before a holiday may see a higher purchase rate afterward. The before-and-after contrast also includes the holiday demand shift. More visitors in those two periods do not make the redesign's separate contribution identifiable without additional assumptions."
+    },
+    {
+      "id": "n30977",
+      "domain": "ceramic-production",
+      "title": "Thermal gradients can damage a firing",
+      "body": "Uneven temperature through a ceramic body can produce differential expansion and cracking. The temperature profile, material, and shape affect this risk. Increasing the number of pieces in a kiln is not a substitute for controlling these conditions."
+    },
+    {
+      "id": "n95148",
+      "domain": "classical-mechanics",
+      "title": "Work in a conservative gravitational field",
+      "body": "For a fixed mass distribution in Newtonian gravity, the work done by gravity between two positions depends only on those endpoints. Traversing a closed route yields zero net gravitational work. A scalar potential represents this property; drag or an explicitly changing field invalidates the stated conclusion."
+    },
+    {
+      "id": "n13742",
+      "domain": "packet-networking",
+      "title": "Retransmission can duplicate traffic",
+      "body": "A sender that does not receive an acknowledgment may retransmit a packet even if the original arrived and only the acknowledgment was lost. Counting transmitted bytes therefore need not equal counting unique delivered payload bytes. A header-overhead ratio alone does not capture this distinction."
+    },
+    {
+      "id": "n58090",
+      "domain": "transport-planning",
+      "title": "Road capacity can constrain realized trips",
+      "body": "A route-choice probability describes allocation among alternatives in a demand model. A physical road segment also has finite capacity, so desired trips and realized flow need not be equal. Applying an unconstrained share model does not remove a queue or congestion delay."
+    },
+    {
+      "id": "n63606",
+      "domain": "textile-imaging",
+      "title": "False bands in a photograph of fine stripes",
+      "body": "A camera pixel lattice may sample closely spaced textile stripes into a much coarser apparent band pattern. Spatial frequencies separated by a reciprocal-lattice frequency can agree at the sample locations, so the image alone cannot identify the original spacing without a bandwidth assumption. Optical blur before capture can reduce this sampling ambiguity; enlarging an already captured image cannot recover the lost distinction."
+    },
+    {
+      "id": "n18564",
+      "domain": "transport-demand-modeling",
+      "title": "Relative utility in a multinomial logit model",
+      "body": "In multinomial logit, alternative i receives probability exp(V_i/s) divided by the sum of these exponentials, for a positive scale s. Only utility differences matter: adding one common constant to all V_i changes no choice share. The model can follow from independent identically distributed Gumbel utility errors; it does not assert that actual travelers always satisfy that assumption."
+    },
+    {
+      "id": "n78650",
+      "domain": "agricultural-experimentation",
+      "title": "Random allocation of fertilizer treatments",
+      "body": "Before applying fertilizer, an experiment randomly assigns comparable plots to treatment or control. This prevents the investigator from systematically assigning the treatment according to soil quality and balances pre-existing factors in expectation. Differences in later yield can estimate the treatment effect under no-interference and comparable-observation assumptions. A particular finite assignment can still be imbalanced."
+    },
+    {
+      "id": "n60488",
+      "domain": "building-controls",
+      "title": "Separate switch points prevent thermostat chatter",
+      "body": "An on/off heating controller can switch off at an upper setpoint and restart only below a lower one. Between these temperatures, its output retains its previous state. A small temperature fluctuation inside this band cannot alone reverse the relay. This deadband controller is distinct from proportional control."
+    },
+    {
+      "id": "n50199",
+      "domain": "equilibrium-statistical-mechanics",
+      "title": "Boltzmann weights for canonical microstates",
+      "body": "For a canonical ensemble at equilibrium, the probability of microstate i is proportional to exp(-E_i/(k_B*T)); normalization divides each weight by the sum over states. Adding the same energy constant to every E_i leaves the probabilities unchanged. This formula assumes the canonical ensemble and is not a claim about arbitrary driven systems."
+    },
+    {
+      "id": "n68463",
+      "domain": "magnetic-materials",
+      "title": "Remanence and a magnetic hysteresis loop",
+      "body": "A ferromagnet can retain magnetization after the applied field returns to zero. Its magnetization at a given field can differ depending on the preceding field trajectory. A cyclic field traces a loop rather than a single-valued response. This statement concerns hysteretic material, not every magnetic substance."
+    },
+    {
+      "id": "n65050",
+      "domain": "web-product-experimentation",
+      "title": "A randomized interface comparison",
+      "body": "Eligible visitors are assigned by a random process to either the existing page or a proposed design before the outcome is observed. Subject to stable measurement, no cross-group interference, and proper handling of repeated visits, the outcome contrast estimates the effect of assignment. Choosing which page to show from a visitor's predicted purchase propensity would lose that causal interpretation without additional assumptions."
+    },
+    {
+      "id": "n77839",
+      "domain": "nuclear-instrumentation",
+      "title": "Detector dead time after an event",
+      "body": "A radiation counter can be unable to register a second event during a short recovery interval after a detection. At high incident rates this produces undercounting. A change in the measured count rate can therefore result from detector saturation rather than a change in the isotope's decay constant."
+    },
+    {
+      "id": "n69389",
+      "domain": "building-controls",
+      "title": "Proportional heat output",
+      "body": "A proportional controller sets its heat command from the current temperature error, subject to actuator bounds. Without an added deadband, memory term, or switching rule, the same error produces the same command regardless of the previous command. It need not have separate start and stop temperatures."
+    },
+    {
+      "id": "n26086",
+      "domain": "electrical-circuit-theory",
+      "title": "Current balance at a circuit node",
+      "body": "When charge is not accumulating at a junction, the sum of currents entering equals the sum leaving. A nonzero residual indicates that a current is missing from the accounting, a measurement is wrong, or the no-accumulation assumption fails. Matching totals does not identify how current divides between individual branches."
+    },
+    {
+      "id": "n73385",
+      "domain": "textile-imaging",
+      "title": "Perspective foreshortens a stripe pattern",
+      "body": "A camera viewing cloth at an oblique angle records a projected stripe spacing that varies with pose. Even a sufficiently resolved image can show this geometric foreshortening. Correcting perspective and preventing pixel-grid aliasing solve different measurement problems."
+    },
+    {
+      "id": "n10572",
+      "domain": "financial-market-models",
+      "title": "Consistent cross-rates in a frictionless currency model",
+      "body": "Assume simultaneous frictionless exchange, unlimited reversible conversion, and no arbitrage. Converting one unit through a currency cycle must return exactly one unit: a product above one makes money in that direction, while a product below one makes money on the reverse route. Thus conversion between two currencies cannot depend on the chosen intermediate currencies. Spreads and changing quotes are outside this model."
+    },
+    {
+      "id": "n98559",
+      "domain": "classical-mechanics",
+      "title": "Drag dissipates energy along a route",
+      "body": "A body moving through a resisting medium can lose mechanical energy to heating. The work from the resistance depends on the motion along the route, not just the endpoint positions. Returning to the starting point does not force the accumulated drag work to be zero."
+    },
+    {
+      "id": "n25693",
+      "domain": "audio-signal-processing",
+      "title": "Frequency ambiguity after uniform audio sampling",
+      "body": "Uniform samples cannot distinguish sinusoids whose frequencies differ by an integer multiple of the sampling rate, with compatible phases. Without an appropriate band limit, a high-frequency tone can therefore be reconstructed as a lower-frequency one. An anti-alias filter must act before measurement; amplitude quantization is a separate source of error."
+    },
+    {
+      "id": "n22629",
+      "domain": "customer-analytics",
+      "title": "Subscription retention under a constant hazard",
+      "body": "In a model where each active account independently cancels at a time-independent rate h, survival to duration t has probability exp(-h*t). The initial cohort therefore thins multiplicatively over equal observation periods. Real customers need not satisfy this assumption, especially when tenure or promotions affect cancellation."
+    }
+  ],
+  "planted": [
+    [
+      "n63880",
+      "n22629"
+    ],
+    [
+      "n68463",
+      "n60488"
+    ],
+    [
+      "n95148",
+      "n10572"
+    ],
+    [
+      "n74309",
+      "n26086"
+    ],
+    [
+      "n47328",
+      "n57674"
+    ],
+    [
+      "n78650",
+      "n65050"
+    ],
+    [
+      "n50199",
+      "n18564"
+    ],
+    [
+      "n25693",
+      "n63606"
+    ]
+  ],
+  "links": [
+    [
+      "n29826",
+      "n68602"
+    ]
+  ]
+}

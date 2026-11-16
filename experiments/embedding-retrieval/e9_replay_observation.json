@@ -1,0 +1,16 @@
+{
+  "command": [
+    "uv",
+    "run",
+    "--frozen",
+    "python",
+    "-I",
+    ".wiki/experiments/embedding-retrieval/e9_runtime_judge.py",
+    ".wiki/experiments/embedding-retrieval/e9_holdout.json",
+    ".wiki/experiments/embedding-retrieval/e9_judgment.json",
+    "18933"
+  ],
+  "stdout": "{\"available\": 8, \"corpus_sha256\": \"4334770091a2982d05a55d654e2f0250c3a1844ee9ecd942bc886542a8cad1c5\", \"gate\": 6, \"hits\": 8, \"pairs\": [[\"n18564\", \"n50199\"], [\"n25693\", \"n63606\"], [\"n22629\", \"n63880\"], [\"n47328\", \"n57674\"], [\"n10572\", \"n95148\"], [\"n65050\", \"n78650\"], [\"n26086\", \"n74309\"], [\"n60488\", \"n68463\"]], \"quotes_valid\": true, \"returned\": 8, \"stage\": \"judgment\"}\n",
+  "stderr": "",
+  "exit_code": 0
+}

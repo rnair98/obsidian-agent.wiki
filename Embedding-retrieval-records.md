@@ -157,3 +157,45 @@ An independent agent replayed the saved responses, verified that inputs match co
 Interpretation: the planted-pair ranking gate survives on these two fixtures. It does not establish factual accuracy, novelty, or discovery value. Review found that the original `ci–td` result treats interest earned as an obligation/burden, which the source does not support. The independent extra `ch–m2` pair may be a valid unplanted analogy; `k1–o1` is a weaker adjacent-computing match. Planted labels are therefore neither a complete truth set nor a factuality score.
 
 The prompt also exposes the number of planted pairs through its requested result count (eight or seven), though it does not expose pair identities. A future holdout must use a fixed result budget, preserve source evidence, check unsupported transfers separately, and exercise the same candidate construction as the product. These experiments support further investigation of bounded direct judgments; they do not justify automatic merging, graph edits, or publication of model inferences as established facts.
+
+## E9: independent holdout, runtime retrieval and quoted evidence
+
+E8's successful ranking left three questions: a fresh corpus, the runtime candidate pool, and unsupported interpretations. E9 changes those disturbances together; it does not isolate which change causes a difference.
+
+- Hypothesis, fixed before running: runtime top-eight neighborhoods retain at least six of eight planted analogies, and direct judgment returns at least six among its first eight results with valid verbatim quotes from both source notes. A smaller count, malformed response or invalid quote falsifies the gate.
+- The result budget is always eight, independent of the answer key. Seed 42 assigns opaque model-facing IDs. The payload contains only note titles, domains, text and allowed candidate pairs.
+- An independent agent authored `e9_holdout.json` without model, embedding or research calls: 36 notes, eight planted pairs, one already-linked pair, and 18 adjacent-field/vocabulary decoys. Descriptive titles and explicit assumptions replace E8's artificial ID titles. Fixture IDs and note order were randomized with seed 9134. The longest `title. body` is 480 characters.
+- `e9_runtime_judge.py` creates temporary vault/assets directories, writes OKF frontmatter and the fixture's actual links, resolves links through `ObsidianVaultOperations.links`, and retrieves through `SimilarityIndex`. Proposed orchestration treats links as undirected when excluding pairs within two hops and requires different domain labels.
+- Bounds: 36 notes, at most 252 candidate pairs, one model call and eight returned bridges. The model receives the fixture bodies as evidence; graph links affect retrieval and exclusion but are not sent as answers. The host rejects unknown IDs, self-pairs, duplicates, pairs outside the pool, and quotes that are not exact source substrings.
+- Model: `gpt-6.1-sol`; local embeddings and runtime identities match E8. `e9_runtime.json` records the application revision and the fixture/script hashes as well as those runtime identities.
+
+Start the same local sidecar as E8 only for a fresh run. The saved-response replay needs neither sidecar nor API access:
+
+```sh
+uv run --frozen python -I .wiki/experiments/embedding-retrieval/e9_runtime_judge.py .wiki/experiments/embedding-retrieval/e9_holdout.json .wiki/experiments/embedding-retrieval/e9_judgment.json 18933
+```
+
+For a new model sample, choose a new output path. The saved JSON retains the complete prompt, input, parsed output, candidates and usage. Do not replace it with a fresh sample. Temporary vault/index files are deleted by the runner.
+
+First-run observation summary, exit 0:
+
+```text
+candidate_pairs=151 available=8 planted=8 gate=6
+returned=8 hits=8 quotes_valid=true gate=6
+fixture sha256=4334770091a2982d05a55d654e2f0250c3a1844ee9ecd942bc886542a8cad1c5
+```
+
+The exact saved-output replay stdout/stderr/exit are in `e9_replay_observation.json`. Returned mappings, strongest first:
+
+1. Boltzmann weights ↔ multinomial logit, with energy mapped to negative utility.
+2. Audio sampling ambiguity ↔ moiré patterns in textile images.
+3. Radioactive decay ↔ constant-hazard subscription retention.
+4. Kiln setup cost per piece ↔ packet header cost per payload byte.
+5. Conservative work ↔ frictionless no-arbitrage currency cycles, using logarithms to compare multiplicative and additive paths.
+6. Randomized fertilizer allocation ↔ randomized interface assignment.
+7. Double-entry balance ↔ no-accumulation current balance, with bookkeeping convention distinguished from physical conservation.
+8. Magnetic hysteresis ↔ thermostat switching deadband, with continuous material memory distinguished from discrete relay state.
+
+An independent agent replayed the saved response, rebuilt the opaque-ID mapping, verified all 16 quotes and the absence of answer-key fields, and reviewed every mechanism, mapping and limitation. A scratch mutation introducing an unsupported quote failed with exit 1. Unlike E8's financial framing error, this review found no actor or effect-direction reversal. This is independent review of one saved sample, not an independent new generation or empirical verification of the transfers.
+
+Interpretation: the bounded synthetic gate survives. The fixture is short and explanatory, and its decoys often state the relevant distinction explicitly. Positive labels are incomplete, several pairs share familiar mathematics, and none establishes novelty or useful discovery. Real titles/prose at larger scale, long notes, other models, prompt injection, model variance, batching and human acceptance remain untested. The result supports a reviewed Hypothesis-note pilot; it does not establish reliable discovery or authorize automatic edits to existing knowledge.
