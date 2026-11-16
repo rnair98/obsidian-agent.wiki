@@ -1,0 +1,34 @@
+Embedding-retrieval-records.md
+  s_4aa9c58e8e86f6::t_80df62613a4a23 87-94,96-106,108-145,147-159
+  s_4aa9c58e8e86f6::t_4cdadf84274436 95,107,146
+experiments/embedding-retrieval/e8_candidates.py
+  s_4aa9c58e8e86f6::t_045cd5e51ec4be 1-66
+experiments/embedding-retrieval/e8_independent_judgment.json
+  s_4aa9c58e8e86f6::t_9f6309aaae8ec1 1-1803
+experiments/embedding-retrieval/e8_judge.py
+  s_4aa9c58e8e86f6::t_448496bb2de2de 1-130
+experiments/embedding-retrieval/e8_original_judgment.json
+  s_4aa9c58e8e86f6::t_88c4b418a4da57 1-1493
+experiments/embedding-retrieval/e8_replay_observations.json
+  s_4aa9c58e8e86f6::t_27a0cabc188c75 1-94
+experiments/embedding-retrieval/e8_runtime.json
+  s_4aa9c58e8e86f6::t_ac505ed703af12 1-20
+experiments/embedding-retrieval/e8_runtime_replication.py
+  s_4aa9c58e8e86f6::t_3daf820564c946 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "69ae82edb76c781998cbceb2d239adc7dc8487e9",
+  "prompts": {},
+  "sessions": {
+    "s_4aa9c58e8e86f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e1b8-6340-7121-b227-05c6cba1d9d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
