@@ -1,0 +1,34 @@
+Connect-workflow.md
+  s_4aa9c58e8e86f6::t_ccb4b4c6f37c70 1-64
+  s_4aa9c58e8e86f6::t_56b2e4fb711aec 65-138
+Home.md
+  s_4aa9c58e8e86f6::t_21002ae144a728 7-8
+experiments/connect/e1_candidate_scope.py
+  s_4aa9c58e8e86f6::t_3bedf2c1427a45 1-190
+experiments/connect/e1_observation.json
+  s_4aa9c58e8e86f6::t_cf80ed9c35d19a 1-19
+experiments/connect/e2_observation.json
+  s_4aa9c58e8e86f6::t_1d4482d61353cc 1-13
+experiments/connect/e2_report.json
+  s_4aa9c58e8e86f6::t_b826c6da36b197 1-163
+experiments/connect/e2_workflow_live.py
+  s_4aa9c58e8e86f6::t_126caccce45d43 1-171
+experiments/connect/e3_stream_equivalence.py
+  s_4aa9c58e8e86f6::t_c254ca3e96d2ea 1-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5681b60d500e9180cb7f8bc24196a47670fab5cc",
+  "prompts": {},
+  "sessions": {
+    "s_4aa9c58e8e86f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e1b8-6340-7121-b227-05c6cba1d9d3",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Rohit Nair <6954311+rnair98@users.noreply.github.com>"
+    }
+  }
+}
