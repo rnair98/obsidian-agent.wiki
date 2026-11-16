@@ -4,6 +4,8 @@ Current usage, setup, architecture, tests and operating contracts live in the [r
 
 ## Plans
 
+- [Connect workflow and validation](https://github.com/rnair98/obsidian-agent/wiki/Connect-workflow)
+
 - [Roadmap](https://github.com/rnair98/obsidian-agent/wiki/Roadmap)
 - [Implementation tasks](https://github.com/rnair98/obsidian-agent/wiki/Implementation-tasks)
 - [Git archaeology through Code Mode](https://github.com/rnair98/obsidian-agent/wiki/Git-archaeology-plan)

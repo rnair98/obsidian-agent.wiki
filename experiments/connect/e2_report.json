@@ -1,0 +1,163 @@
+{
+  "run_id": "a8aaa8df-fc11-434c-ad94-6b76d24bdde1",
+  "topic": "Find useful structural analogies across fields.",
+  "model": "gpt-6.1-sol",
+  "status": "draft",
+  "source_count": 36,
+  "candidate_count": 161,
+  "truncated_sources": [],
+  "hypotheses": [
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: normalized exponential weights support the same relative-score reasoning in equilibrium physics and discrete choice.",
+      "mapping": "Map -E_i to V_i and k_B*T to s. Microstates correspond to alternatives, and the partition sum corresponds to the choice denominator. Transfer probability-ratio reasoning: common score shifts cancel, while score differences determine relative probabilities.",
+      "limitation": "This is a mathematical correspondence, not evidence that travelers form a thermal ensemble. Each model retains its own assumptions.",
+      "sources": [
+        {
+          "path": "notes/n50199.md",
+          "sha256": "b1cd2dbb1cdf9ddfb2bbabf1029294d43e315463ec1f498557e5336c9ef98b20",
+          "quote": "Adding the same energy constant to every E_i leaves the probabilities unchanged."
+        },
+        {
+          "path": "notes/n18564.md",
+          "sha256": "9586c978535bae0d3b70a13a9df177c3986ab0dbf3e7a53b3e72458fcfecc722",
+          "quote": "In multinomial logit, alternative i receives probability exp(V_i/s) divided by the sum of these exponentials, for a positive scale s."
+        }
+      ]
+    },
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: reversible currency consistency and conservative work share a path-independence structure.",
+      "mapping": "Map currencies to positions and logarithms of conversion factors to additive work increments. A cycle product of one becomes a cycle sum of zero. Transfer the potential-based consistency test: alternative routes between the same endpoints must agree.",
+      "limitation": "Exchange factors are multiplicative and require logarithms for this mapping. Spreads or changing quotes invalidate the exchange assumptions, just as drag or changing fields invalidate the stated gravitational result.",
+      "sources": [
+        {
+          "path": "notes/n10572.md",
+          "sha256": "2ff5af1f2e893e1b238e796e1ef657dd20f55064aaf3b4f9e9791d8cece6ecbd",
+          "quote": "Thus conversion between two currencies cannot depend on the chosen intermediate currencies."
+        },
+        {
+          "path": "notes/n95148.md",
+          "sha256": "60f0b4e86d36f84dfdf4b71e7fc118aff3f17a4d81c451b581d8a3e161256625",
+          "quote": "Traversing a closed route yields zero net gravitational work. A scalar potential represents this property"
+        }
+      ]
+    },
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: independent removal at a constant individual hazard produces the same exponential survival structure for nuclei and subscription accounts.",
+      "mapping": "Map an undecayed nucleus to an active account, disintegration to cancellation, and the decay constant to h. Transfer multiplicative cohort forecasting: each equal interval retains the same expected fraction, rather than removing a fixed number.",
+      "limitation": "Customer behavior need not have an age-independent hazard. The analogy applies only to the stipulated independent, constant-rate model.",
+      "sources": [
+        {
+          "path": "notes/n63880.md",
+          "sha256": "b8dcb09f2c827ddaba03f214768de7916b51414bed73f22f711dc89cc64d98b3",
+          "quote": "The expected number remaining falls exponentially; after each half-life, half of that expected population remains."
+        },
+        {
+          "path": "notes/n22629.md",
+          "sha256": "2ca21e03689b5c9aa995243e87682811b662d0cb43a012653d81888ae565ac2e",
+          "quote": "In a model where each active account independently cancels at a time-independent rate h, survival to duration t has probability exp(-h*t)."
+        }
+      ]
+    },
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: batching amortizes a fixed overhead while trading lower overhead per useful unit against additional waiting.",
+      "mapping": "Map kiln setup cost C to header bytes H, acceptable pieces m to payload bytes P, and kiln capacity to the transmission-unit limit. Transfer the ratio calculation C/m versus H/P, while evaluating aggregation delay separately.",
+      "limitation": "Monetary setup cost and transmitted bytes are different quantities. Rejects, variable energy, loss recovery, and variable protocol overhead are outside the shared fixed-overhead calculation.",
+      "sources": [
+        {
+          "path": "notes/n47328.md",
+          "sha256": "e055a584cfd9b822b114419123fa6753e17b142ceb0cb357ceb5cec022c9f018",
+          "quote": "If that setup cost is C and the batch contains m acceptable pieces, the setup contribution per piece is C/m."
+        },
+        {
+          "path": "notes/n57674.md",
+          "sha256": "90b2a1b181517c68a37dd4f60ec4daa6e19b0bc675a0dce5abe0349585b57ff9",
+          "quote": "Holding data until a larger packet can be formed adds delay, and the maximum transmission unit limits aggregation."
+        }
+      ]
+    },
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: history-dependent response requires a state description richer than the current input alone.",
+      "mapping": "Map temperature to applied field, heating output to magnetization, and previous relay state to magnetic history. Transfer a diagnostic: approach the same input from different histories and check whether the outputs differ before fitting a single-valued response.",
+      "limitation": "A two-state thermostat does not reproduce a ferromagnet's material dynamics or establish its switching thresholds.",
+      "sources": [
+        {
+          "path": "notes/n60488.md",
+          "sha256": "6f372e09c380f236e604836ee0ffab215181b6f66f3b3244477dd81bd6affaf6",
+          "quote": "Between these temperatures, its output retains its previous state."
+        },
+        {
+          "path": "notes/n68463.md",
+          "sha256": "740dbe63969a47fb8cf6dfcd25cd9cc8ea37b97c0702716cec78b44779b1cb55",
+          "quote": "Its magnetization at a given field can differ depending on the preceding field trajectory."
+        }
+      ]
+    },
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: discrete sampling makes distinct underlying frequencies observationally indistinguishable unless the input bandwidth is constrained.",
+      "mapping": "Map spatial stripe frequency to temporal tone frequency, the pixel lattice to uniform sampling times, and reciprocal-lattice frequency to sampling rate. Transfer prevention reasoning: suppress ambiguous high frequencies before capture rather than expecting later processing to recover their identity.",
+      "limitation": "The spatial lattice can be multidimensional, whereas the audio example is temporal. The correspondence concerns sampling ambiguity, not perspective distortion or amplitude quantization.",
+      "sources": [
+        {
+          "path": "notes/n63606.md",
+          "sha256": "8e40310a3859effcdbcb78c87924eaf78d74f097fa869e42504d701053d5196b",
+          "quote": "Spatial frequencies separated by a reciprocal-lattice frequency can agree at the sample locations"
+        },
+        {
+          "path": "notes/n25693.md",
+          "sha256": "3f489e73e0a653902c9b513e2b7ca5f729606dea1e393f08f5c7fa9649ab8861",
+          "quote": "Uniform samples cannot distinguish sinusoids whose frequencies differ by an integer multiple of the sampling rate, with compatible phases."
+        }
+      ]
+    },
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: aggregate balance is a useful error detector but an incomplete validator of internal allocation.",
+      "mapping": "Map entering and leaving current totals to debit and credit totals, and a current residual to a posting imbalance. Transfer a two-stage check: test total consistency first, then independently inspect branch allocation or transaction meaning.",
+      "limitation": "Current balance follows charge conservation under no accumulation; ledger balance follows a recording convention. A balanced ledger need not faithfully represent real transactions.",
+      "sources": [
+        {
+          "path": "notes/n26086.md",
+          "sha256": "b7291f98b7be160c7498e4d312d13bc6de723a087561611819328255f98c035a",
+          "quote": "Matching totals does not identify how current divides between individual branches."
+        },
+        {
+          "path": "notes/n74309.md",
+          "sha256": "3c10122daa0e47c2d932edb9481d8b29e16efb0cb8d3187678a88667fb79f48f",
+          "quote": "Balance alone does not reveal an omitted transaction, a fabricated balanced entry, or an amount assigned to the wrong account."
+        }
+      ]
+    },
+    {
+      "type": "Hypothesis",
+      "status": "draft",
+      "mechanism": "Hypothesis: randomized assignment separates intervention allocation from pre-existing outcome predictors in both agricultural and interface experiments.",
+      "mapping": "Map plots to eligible visitors, fertilizer to the proposed page, and yield to the measured visitor outcome. Transfer the design rule: assign treatment randomly before observing outcomes rather than selecting treatment from predicted performance.",
+      "limitation": "Randomization balances factors in expectation, not necessarily in a particular sample. Interference, observation differences, and repeated visits require domain-specific handling.",
+      "sources": [
+        {
+          "path": "notes/n78650.md",
+          "sha256": "e7a49cfe431d60ff70cf3b15f707cec19324f1df7105b9788b198946625b333b",
+          "quote": "This prevents the investigator from systematically assigning the treatment according to soil quality and balances pre-existing factors in expectation."
+        },
+        {
+          "path": "notes/n65050.md",
+          "sha256": "040c6615e1aa7408475996539ec401e22aaa4f88bc7a0987c687bf04f40f0f6f",
+          "quote": "Choosing which page to show from a visitor's predicted purchase propensity would lose that causal interpretation without additional assumptions."
+        }
+      ]
+    }
+  ]
+}

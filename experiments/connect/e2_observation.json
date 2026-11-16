@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "source_count": 36,
+  "candidate_count": 161,
+  "returned": 8,
+  "known_pair_hits": 8,
+  "gate": 6,
+  "model_calls": 1,
+  "source_files_unchanged": true,
+  "fixture_sha256": "4334770091a2982d05a55d654e2f0250c3a1844ee9ecd942bc886542a8cad1c5",
+  "vault_and_index_removed": true,
+  "embedding_server_stopped": true
+}

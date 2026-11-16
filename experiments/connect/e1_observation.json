@@ -1,0 +1,19 @@
+{
+  "fixture_sha256": "4334770091a2982d05a55d654e2f0250c3a1844ee9ecd942bc886542a8cad1c5",
+  "sqlite_vec": "0.1.10a4+cercova.1",
+  "model_calls": 0,
+  "notes": 36,
+  "candidate_pairs": 161,
+  "planted_retained": 8,
+  "saved_judgment_hits": 8,
+  "valid_quotes": 16,
+  "public_commands": [
+    "vault similar",
+    "vault links",
+    "vault backlinks"
+  ],
+  "vault_unchanged": true,
+  "index_outside_vault": true,
+  "vault_and_index_removed": true,
+  "embedding_server_stopped": true
+}
